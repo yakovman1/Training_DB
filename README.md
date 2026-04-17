@@ -36,7 +36,7 @@
 
 ```bash
 git clone <ваш-репозиторий>
-cd TG_chanel
+cd Training_DB
 ```
 
 ### 2. Настройте переменные окружения
