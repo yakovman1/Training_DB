@@ -1,0 +1,35 @@
+# Environment variables
+.env
+
+# Runtime data and logs
+data/
+airflow/logs/
+superset_home/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Files that SHOULD be committed (for the course)
+# - docker-compose.yml
+# - .env.example
+# - init.sql
+# - README.md
+# - airflow/dags/ (example DAGs)
+
